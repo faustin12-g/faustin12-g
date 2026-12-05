@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Faustin+Nshimiyimana;Full-Stack+Software+Engineer;Builder+of+AI+%26+Offline-First+Systems;Based+in+Kigali%2C+Rwanda" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Faustin+Nshimiyimana;Full-Stack+Software+Engineer;Mastercard+Foundation+Fellow;Based+in+Kigali%2C+Rwanda" alt="Typing SVG" />
 
 <br/>
 
@@ -25,37 +25,35 @@
 </div>
 <br/>
 
-I am a **JavaScript full-stack engineer** — React and Next.js on the frontend, Node.js and Express on the backend, with PostgreSQL and MongoDB underneath. I am a final-year **Information Technology student at the University of Rwanda, School of ICT**, and I am sharpening that specialization further through a two-year full-stack engineering bootcamp at **THE GYM Rwanda**.
+I am a **JavaScript full-stack engineer**: React, Next.js and React Native on the frontend, Node.js and Express on the backend, with PostgreSQL and MongoDB underneath. I am a final-year **Information Technology student at the University of Rwanda**, a **Jim Leech Mastercard Foundation Fellow** (Queen's University, DDQIC), and I am sharpening my engineering through a two-year full-stack program at **THE GYM Rwanda**.
 
-I build software at the intersection of practical infrastructure and applied AI: localized language assistants, offline-first data sync, and resilient full-stack architecture for markets where connectivity and access are not guaranteed.
+I like building software that works for the people who actually use it, and I start by listening to them. Right now I am building **Bimoto**, a ride-hailing app that connects passengers with moto riders across Rwanda.
 
-I currently co-found and build two products end to end, frontend to database:
-
-- **Rosha AI** a WhatsApp-first, Kinyarwanda-language AI tax compliance assistant for Rwandan SMEs.
-- **Sanara** a patient health record system built for offline sync in low-connectivity clinical environments.
+Outside of code, I serve as an **Ingazi Youth Ambassador**: I have enrolled 1,000+ young Rwandans in digital skills training and lead a community of 400+ young people I coach through job applications.
 
 <br/>
 
 ## Experience
 
-**Co-Founder**  Rosha AI · Sanara
-Designing and building AI-driven and offline-first products from the ground up, from architecture to user-facing product decisions.
+**Software Engineer Intern** · Learnlife Rwanda Hub *(Aug 2026 – Present)*
+Building features across the React Native mobile app and Node.js backend for Bimoto, an Uber-style app for Rwanda's moto taxis.
 
-**Software Engineer**  Ingoga Technologies
-Designed and deployed full-stack features for client applications, including the Ubuzima Digital System, an asynchronous hospital queue management platform built on event-driven WebSockets for real-time tracking.
+**Full-Stack Engineering Trainee** · THE GYM Rwanda *(Jun 2025 – Jun 2027)*
+Two-year intensive program covering advanced software engineering practices, system design, and team-based delivery on production-grade codebases.
 
-**Software Intern**  Zaantu Uganda Ltd
-Contributed to internal software development workflows and delivered scalable components under professional engineering mentorship.
+**Jim Leech Mastercard Foundation Fellow** · Queen's University, DDQIC *(2026)*
+Selective entrepreneurship fellowship for young African founders.
 
-**Full-Stack Engineering Trainee** THE GYM Rwanda
-Two-year intensive bootcamp covering advanced software engineering practices, system design, and team-based delivery on production-grade codebases.
+**Ingazi Youth Ambassador** · Ministry of Youth and Arts *(Aug 2025 – Present)*
+Enrolled 1,000+ youth onto the Ingazi digital skills platform and coached 200+ one on one on CVs, cover letters and interviews.
 
 <br/>
 
 ## GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=faustin12-g&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=faustin12-g&theme=tokyonight&hide_border=true" alt="GitHub Streak and Total Contributions" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=faustin12-g&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
 </div>
 
 <div align="center">
@@ -80,7 +78,7 @@ Two-year intensive bootcamp covering advanced software engineering practices, sy
 ![Django](https://img.shields.io/badge/Django-REST_Framework-092E20?style=flat-square&logo=django&logoColor=white)
 ![.NET Core](https://img.shields.io/badge/.NET_Core-Enterprise-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-Real--Time-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-Federated-E10098?style=flat-square&logo=graphql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-APIs-E10098?style=flat-square&logo=graphql&logoColor=white)
 
 **Frontend & Mobile**
 ![React](https://img.shields.io/badge/React-Hooks_%26_Context-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -95,12 +93,12 @@ Two-year intensive bootcamp covering advanced software engineering practices, sy
 ![Redis](https://img.shields.io/badge/Redis-Caching-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-API_Docs-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)
 
 **AI & Applied ML**
 ![LangChain](https://img.shields.io/badge/LangChain-RAG_Systems-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-Node.js-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/AI_Modeling-Rosha_AI-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?style=flat-square&logo=openai&logoColor=white)
 
 <br/>
 
