@@ -35,32 +35,32 @@ Outside of code, I serve as an **Ingazi Youth Ambassador**: I have enrolled 1,00
 
 ## Experience
 
-**Software Engineer Intern** · Learnlife Rwanda Hub *(Aug 2026 – Present)*
+**Software Engineer** · Learnlife Rwanda Hub *(Aug 2026 – Present)*
 Building features across the React Native mobile app and Node.js backend for Bimoto, an Uber-style app for Rwanda's moto taxis.
 
 **Full-Stack Engineering Trainee** · THE GYM Rwanda *(Jun 2025 – Jun 2027)*
 Two-year intensive program covering advanced software engineering practices, system design, and team-based delivery on production-grade codebases.
-
-**Jim Leech Mastercard Foundation Fellow** · Queen's University, DDQIC *(2026)*
-Selective entrepreneurship fellowship for young African founders.
-
-**Ingazi Youth Ambassador** · Ministry of Youth and Arts *(Aug 2025 – Present)*
-Enrolled 1,000+ youth onto the Ingazi digital skills platform and coached 200+ one on one on CVs, cover letters and interviews.
 
 <br/>
 
 ## GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=faustin12-g&theme=tokyonight&hide_border=true" alt="GitHub Streak and Total Contributions" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api?username=faustin12-g&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-</div>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=faustin12-g&theme=tokyo-night&hide_border=true" width="97%" />
-</div>
+<img src="https://img.shields.io/badge/Total_Contributions-1,031-2196F3?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions" />
 
-<br/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/2026-844-39D353?style=flat-square" alt="2026" />
+<img src="https://img.shields.io/badge/2025-152-26A641?style=flat-square" alt="2025" />
+<img src="https://img.shields.io/badge/2024-34-006D32?style=flat-square" alt="2024" />
+<img src="https://img.shields.io/badge/2023-1-0E4429?style=flat-square" alt="2023" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=faustin12-g&theme=tokyonight&hide_border=true&hide_total_contributions=true" alt="GitHub Streak" width="60%" />
+
+</div>
 
 ## Technical Skills
 
